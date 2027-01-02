@@ -26,7 +26,7 @@ Software developer and Python programmer. I typically build CLI tools to streaml
 
 ## Featured Projects
 
-* [**doc-engine-cli**](https://github.com/leonardosalasd/doc-engine-cli) ⭐️ 48
+* [**doc-engine-cli**](https://github.com/leonardosalasd/doc-engine-cli) ⭐️ 49
   <br>A Python CLI that transforms any `.md` file into academic PDFs using Typst — simple, pretty, and configurable.
 
 ---
